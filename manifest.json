@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Audio Mode",
+  "version": "1.0",
+  "description": "Listen to YouTube videos in audio-only mode to save data",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
